@@ -47,9 +47,19 @@ Building with code, data, and curiosity.
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 </p>
 
-### Web Development & Databases
+### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express,mysql,sqlite,docker,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" />
 </p>
 
 ### Tools
@@ -100,19 +110,6 @@ A project focused on improving railway-crossing awareness through train informat
 - Designed to support safer, better-informed travel decisions.
 
 [![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/moksh2006/Smart-Cross)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=moksh2006&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Moksh's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moksh2006&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=moksh2006&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
 
 ---
 
